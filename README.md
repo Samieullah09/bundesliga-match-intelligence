@@ -114,8 +114,8 @@ Views: `fact_team_match` (two rows per match), `final_table`, `promoted_elo`.
   correct, but the top 4 race was not: Hoffenheim and Leverkusen were rated more likely than
   Leipzig and Stuttgart. Title odds of dominant favourites are probably overstated because
   ratings stay fixed during the simulation.
-- **Query performance:** the rolling form query (Q14) took 2.126 ms before and
-  0.550 ms after adding indexes (`EXPLAIN ANALYZE`).
+- **Query performance:** the rolling form query (Q14) took 2.847 ms before and
+  0.721 ms after adding indexes (`EXPLAIN ANALYZE`).
 
 ## Limitations
 
